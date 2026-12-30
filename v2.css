@@ -62,3 +62,16 @@ button{color:var(--ink);font-weight:650;letter-spacing:inherit}button:active{tra
 .choice>span:last-of-type{display:flex;align-items:center;justify-content:center;max-width:100%;font-size:10.5px;word-break:keep-all;overflow-wrap:normal;text-align:center;line-height:1.17;padding:0 1px}
 @media(max-height:800px){.choice{height:80px;min-height:80px;flex-basis:84px;grid-template-rows:minmax(0,1fr) 25px}.choice>span:last-of-type{font-size:10px}.finish-stage .friend img{height:112px}}
 @media(max-height:680px){.stage{grid-template-rows:54px minmax(0,1fr) auto;padding:0 6px 6px}.choice{height:72px;min-height:72px;flex-basis:78px;grid-template-rows:minmax(0,1fr) 23px}.finish-stage .friend img{height:78px}}
+/* Sound controls: keep narration replay near the text; open settings only on demand. */
+.editor .top,.finish .top{position:relative;z-index:10}
+.audio-popover{position:absolute;top:calc(100% + 5px);right:0;width:min(100%,250px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;background:#fffaf0;border:1px solid #d4c9b3;padding:7px;border-radius:13px;box-shadow:0 5px 18px #51452d35;z-index:20}
+.audio-popover[hidden]{display:none!important}
+.audio-popover .icon-button{width:100%;min-width:48px;height:auto;min-height:60px;font-size:12px;box-shadow:none}
+.audio-popover .icon-button small{font-size:11px;white-space:normal;line-height:1.15}
+.editor .top [data-action=audio-menu] small,.finish .top [data-action=audio-menu] small{font-size:10px;white-space:normal;line-height:1.05}
+.stage{grid-template-rows:40px minmax(0,1fr) auto}
+.voice-box{position:relative;grid-row:3;grid-column:1;align-self:end;display:grid;grid-template-columns:minmax(0,1fr) 48px;align-items:center;gap:5px;padding:3px 4px 3px 7px;background:#fffcf1;border:1px solid #e0d8c5;border-radius:11px;margin:4px 0 0;min-width:0}
+.stage .voice-box .voice-line{position:static;grid-area:auto;align-self:center;margin:0;min-height:0;padding:4px 2px;background:none;border:0;box-shadow:none;font-size:13px;text-align:center}
+.caption-replay{width:48px;min-width:48px;min-height:48px;padding:4px 2px;background:#f2f2e6;border:1px solid #dddcc9;border-radius:9px;box-shadow:none}
+.caption-replay svg{width:21px;height:21px}.caption-replay small{font-size:9px}
+@media(max-height:680px){.stage{grid-template-rows:38px minmax(0,1fr) auto}.stage .voice-box .voice-line{font-size:11px}.voice-box{padding:2px 3px}}
