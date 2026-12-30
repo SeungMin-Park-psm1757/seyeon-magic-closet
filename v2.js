@@ -14,7 +14,7 @@ const state={view:'home',mode:saved.mode==='story'?'story':'free',theme:has(them
 let audioMenuOpen=false;
 let seq=0,music=null,musicFile='',ctx=null,ducked=false,idle=0,lastItem=0,itemNum=0,railPos={};
 const esc=s=>String(s).replace(/[&<>"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]));
-const scenePath=id=>'assets/v2/scenes/'+id+'.webp',spritePath=(look,color='original')=>'assets/v2/sprites/'+look+'-'+color+'.webp';
+const scenePath=id=>id==='room'?'assets/v3/wardrobe.webp':'assets/v2/scenes/'+id+'.webp',spritePath=(look,color='original')=>'assets/v2/sprites/'+look+'-'+color+'.webp';
 const getLook=()=>find(items,state.look)||items[0],getChar=()=>find(chars,state.char),getScene=()=>find(scenes,state.bg),getTheme=()=>find(themes,state.theme);
 const snapshot=()=>({char:state.char,look:state.look,color:state.color,pattern:state.pattern,bg:state.bg,sticker:state.sticker,mode:state.mode,theme:state.theme});
 function persist(){try{localStorage.setItem(key,JSON.stringify({...snapshot(),album:state.album,muted:state.muted,musicOff:state.musicOff,voiceOff:state.voiceOff}));}catch{}}
