@@ -104,3 +104,5 @@ button:focus-visible{outline:3px solid #9f4e84;outline-offset:2px}
 .theme-card small{font-family:system-ui,'Malgun Gothic',sans-serif;font-size:11px}
 @media(max-height:800px){.storybook-home .home-menu .big:not(.primary) .painted-art{height:60px}}
 @media(max-height:680px){.hero-title h1{font-size:clamp(28px,8.8vw,40px)}.storybook-home .home-menu .big:not(.primary) .painted-art{height:43px}.theme-grid{grid-template-rows:minmax(118px,1.15fr) repeat(2,minmax(105px,1fr))}.theme-card span{font-size:16px}}
+/* Desktop browsers preview the same portrait canvas rather than cropping the cover. */
+@media(min-width:700px){#app{width:min(500px,calc((100dvh - 36px) * .48))}.hero-title h1{font-size:clamp(28px,4.5vh,46px)}.storybook-home .home-menu .primary{font-size:clamp(23px,3.6vh,33px)}.storybook-home .home-menu .big:not(.primary) span{font-size:clamp(17px,2.5vh,23px)}}
