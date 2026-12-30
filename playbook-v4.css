@@ -1,0 +1,99 @@
+/* V4 playable picturebook: the environment is the canvas, not a card. */
+.immersive-play{position:relative;width:100%;padding:0!important;isolation:isolate;gap:0!important;background:#d5a7cb var(--stage) center top/100% auto no-repeat;color:#783755}
+.immersive-play .top{position:absolute;top:max(9px,env(safe-area-inset-top));left:10px;right:10px;z-index:16;align-items:center;display:grid;grid-template-columns:48px minmax(0,1fr) 48px;gap:8px;margin:0;height:62px;min-height:62px}
+.immersive-play .top .icon-button{width:48px;height:48px;min-width:48px;min-height:48px;border:2px solid #e6c394;background:radial-gradient(circle at 40% 20%,#fff9e8,#f6dfba);color:#a76c42;box-shadow:0 3px 0 #98633e73,inset 0 1px #fff;padding:7px;display:grid;place-items:center}
+.immersive-play .top .icon-button svg{width:27px;height:27px;stroke-width:2.4px}.immersive-play .top .icon-button small{display:none}
+.immersive-play .top .heading{position:relative;align-self:center;border:2px solid #e3a96b;outline:2px solid #ffffd8;border-radius:46% 46% 36% 36% / 38% 38% 36% 36%;background:radial-gradient(ellipse at 50% 15%,#fffbed,#fff1d5);box-shadow:0 4px 0 #a371456b,0 0 0 1px #a16d4c;padding:13px 4px 10px;min-height:54px;z-index:1}
+.immersive-play .top .heading:before{content:"";position:absolute;left:50%;top:-20px;transform:translateX(-50%);width:62px;height:28px;background:url('assets/v3/bow.webp') center/contain no-repeat;pointer-events:none}
+.immersive-play .top .heading:after{content:"";position:absolute;inset:4px;border:1px dashed #ca9d7766;border-radius:inherit;pointer-events:none}
+.immersive-play .top .heading h1{font:400 clamp(22px,6.3vw,31px)/1.1 Jua,'Malgun Gothic',sans-serif;color:#833951;margin:0;padding:0;white-space:nowrap;text-shadow:0 1px #fff7e8;letter-spacing:-.06em}
+.immersive-play .top .heading p{display:none}.immersive-play .audio-popover .icon-button{width:auto;height:auto;min-width:48px}
+.immersive-play .stage{flex:1 1 auto;min-height:0!important;position:relative;display:block;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none;background:var(--stage) center center/cover no-repeat;overflow:hidden;isolation:isolate;margin:0!important}
+.immersive-play .scene-floor{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#5f2c6920 0%,transparent 20%,transparent 84%,#75465a10 100%)}
+.immersive-play .scene-tag{display:none}
+.immersive-play .stage .main-avatar{position:absolute!important;display:block;inset:clamp(132px,17vh,156px) 0 13px!important;margin:0!important;z-index:2;pointer-events:none}
+.immersive-play .stage .main-avatar .avatar{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;overflow:visible;filter:drop-shadow(1px 3px 1px #6c3d361a)}
+.immersive-play .foot-shadow{position:absolute;left:50%;bottom:3%;width:min(44%,156px);height:16px;transform:translateX(-50%);background:radial-gradient(ellipse,#6547476a 0%,#65473d32 39%,transparent 74%);filter:blur(1.5px)}
+.immersive-play .story-stage .main-avatar.with-friend{inset:clamp(135px,17vh,156px) -17px 11px 62px!important}
+.immersive-play .story-companion,.immersive-play .finish-stage .friend{position:absolute!important;z-index:5;bottom:18px;left:4px;right:auto;top:auto;width:31%;max-width:126px;display:grid;place-items:center;grid-template-rows:minmax(0,1fr) auto;justify-content:center;margin:0!important;padding:0;background:transparent;border:0;min-width:48px;min-height:48px}
+.immersive-play .story-companion:before,.immersive-play .finish-stage .friend:before{content:"";position:absolute;bottom:3px;left:12%;width:76%;height:12px;background:radial-gradient(ellipse,#664d4055,transparent 72%);pointer-events:none;z-index:-1}
+.immersive-play .story-companion img,.immersive-play .finish-stage .friend img{width:100%;height:clamp(93px,20vh,176px);object-fit:contain;object-position:center bottom;filter:drop-shadow(0 4px 2px #825d3a35)}
+.immersive-play .finish-stage .friend span{min-height:48px;display:grid;place-items:center;margin:-4px 0 0;border:2px solid #dca379;background:#fff1d9;color:#98506b;border-radius:22px;padding:5px 12px;font-size:14px}
+.immersive-play .finish-stage .friend.visited span{background:#f9d9df;color:#943958}
+.immersive-play .stage .voice-box{position:absolute!important;top:78px;bottom:auto;left:50%;transform:translateX(-50%);width:min(85%,300px);min-height:48px;display:flex;gap:1px;align-items:center;justify-content:center;margin:0;padding:6px 7px 6px 12px;z-index:7;border:2px solid #dfa86d;outline:2px solid #fff6d9;border-radius:39% 36% 32% 35% / 35% 37% 32% 36%;background:#fff7e8f5;box-shadow:0 3px 3px #95665842}
+.immersive-play .stage .voice-box:after{content:"";position:absolute;bottom:-9px;left:64%;width:17px;height:15px;transform:rotate(45deg) skew(9deg,9deg);border-right:2px solid #dfa86d;border-bottom:2px solid #dfa86d;background:#fff7e8;z-index:-1}
+.immersive-play .stage .voice-box .voice-line{font:400 clamp(13px,3.9vw,18px)/1.18 Jua,'Malgun Gothic',sans-serif;color:#803849;display:block;white-space:normal;flex:1;margin:0!important;min-height:0;padding:0;background:none;box-shadow:none;border:0;position:static}
+.immersive-play .caption-replay{flex:0 0 48px;width:48px;height:48px;min-height:48px;min-width:48px;border-radius:50%;border:1px solid #e5c89d;background:#fff1db;color:#b47748;display:grid;place-items:center;padding:7px}
+.immersive-play .caption-replay svg{width:22px;height:22px}.immersive-play .caption-replay small{display:none}
+.immersive-play .photo-sticker{z-index:6;bottom:17px;right:10px;width:44px;filter:drop-shadow(0 2px 4px #fceea0)}
+.immersive-play .wardrobe-panel,.immersive-play .finish-actions{flex:0 0 auto;position:relative;z-index:8;isolation:isolate;border:0;border-radius:0;box-shadow:none;background:transparent;margin:-3px 0 0;padding:21px 18px max(14px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:5px;min-height:0}
+.immersive-play .wardrobe-panel:before,.immersive-play .finish-actions:before{content:"";position:absolute;inset:-8px 1px 1px;background:url('assets/v4/frame.webp') center/100% 100% no-repeat;z-index:-2;pointer-events:none}
+.immersive-play .wardrobe-panel:after,.immersive-play .finish-actions:after{content:"";position:absolute;inset:15px 16px 12px;background:radial-gradient(ellipse,#fff8e5,#fff4dd85);border-radius:12px;z-index:-1;pointer-events:none;opacity:.62}
+.immersive-play .panel-ornament{position:absolute;width:65px;height:33px;top:-14px;left:50%;transform:translateX(-50%);pointer-events:none;z-index:1;filter:drop-shadow(0 2px 1px #875e4448)}
+.immersive-play .panel-ornament img{width:100%;height:100%}
+.immersive-play .tabs{display:grid;flex:0 0 52px;grid-template-columns:repeat(5,1fr);gap:3px;align-items:stretch;padding:0 2px 4px;border-bottom:1px solid #e3b890}
+.immersive-play .tabs button{position:relative;border:1.5px solid #dfb586;background:linear-gradient(#fff9e7,#fbe7c8);border-radius:18px 18px 8px 8px;box-shadow:inset 0 0 0 2px #fffceb,0 2px 0 #b98a6830;color:#a96174;display:grid;gap:2px;padding:3px 0;min-height:48px}
+.immersive-play .tabs button.active{border:2px solid #ca7891;background:linear-gradient(#f7c7d1,#eeb5cb);box-shadow:inset 0 0 0 2px #ffedf1,0 2px 0 #b3668150;color:#9a385c}
+.immersive-play .tabs button svg{width:24px;height:24px;color:inherit;stroke-width:2px}.immersive-play .tabs button small{font-family:Jua,'Malgun Gothic',sans-serif;font-size:14px;font-weight:400}
+.immersive-play .swipe-section{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;gap:4px;align-items:center;flex:0 0 auto;margin:0;padding:0;min-height:0}
+.immersive-play .rail-arrow{width:42px;min-width:42px;height:52px;min-height:52px;border-radius:22px;border:2px solid #dfb887;background:linear-gradient(#fff8e3,#f9e2bb);color:#a86e47;font-size:31px;line-height:1;box-shadow:0 3px #b3865d45,inset 0 1px #fff;padding:0}
+.immersive-play .choice-rail{display:flex;gap:6px;scroll-snap-type:x proximity;padding:5px 2px 7px;min-width:0;align-items:stretch;max-width:100%;flex:1}
+.immersive-play .choice{height:119px;min-height:119px;flex:0 0 calc((100% - 12px)/3);min-width:76px;padding:3px;grid-template-rows:minmax(0,1fr) 23px;scroll-snap-align:start;background:linear-gradient(#fff9e9,#fff1d8);border:2px solid #e3b685;border-radius:15px;box-shadow:0 2px 0 #be966a60,inset 0 0 0 2px #fff9e7;color:#92536a;font-weight:400}
+.immersive-play .choice-art{background:radial-gradient(ellipse,#fff9ed,#f8e6cb);border-radius:10px;overflow:hidden;min-width:0}.immersive-play .choice-art .garment-art{object-fit:contain;max-width:100%;max-height:100%;padding:1px;filter:drop-shadow(0 2px 1px #a8785540)}
+.immersive-play .choice.selected{background:#fff1ee;border:2.5px solid #bb5273!important;box-shadow:0 2px #ae426b45,inset 0 0 0 2px #fff9ed;padding:2.5px;color:#8e3654}
+.immersive-play .choice>i{width:25px;height:25px;right:-2px;top:-3px;background:#c45476;border:2px solid #fff4e0;z-index:3}.immersive-play .choice>i svg{width:16px;height:16px}
+.immersive-play .choice>span:last-of-type{font-family:Jua,'Malgun Gothic',sans-serif;font-size:11px;line-height:1.05;font-weight:400;word-break:keep-all;overflow:hidden}
+.immersive-play .editor-footer{display:grid;grid-template-columns:.65fr 1fr 1.55fr;gap:5px;flex:0 0 57px}
+.immersive-play .editor-footer button,.immersive-play .finish-actions button.big{min-height:56px;display:flex;justify-content:center;align-items:center;border:2px solid #dfb584;border-radius:26px;background:linear-gradient(#fff9e3,#f9e2bb);box-shadow:0 3px 0 #b58b6666,inset 0 0 0 2px #fffaeb;color:#9a5264;padding:4px;gap:3px;font:400 17px/1.05 Jua,'Malgun Gothic',sans-serif;white-space:nowrap}
+.immersive-play .editor-footer button[data-action=undo]{flex-direction:column;font-size:10px;gap:0;min-height:56px}.immersive-play .editor-footer button[data-action=undo] svg{width:21px;height:21px}
+.immersive-play .editor-footer .painted-art{width:25px;height:25px;filter:drop-shadow(0 2px 1px #b1824830)}
+.immersive-play .editor-footer button.primary,.immersive-play .finish-actions button.primary{position:relative;border:2px solid #e6b88e!important;background:linear-gradient(#c96783,#b44168)!important;color:#fff5dc!important;text-shadow:0 2px 0 #943e5c;box-shadow:0 4px 0 #9e4963aa,inset 0 1px #e68eaa!important;font-size:clamp(19px,5vw,26px);border-radius:30px;min-width:0}
+.immersive-play .editor-footer button.primary:after,.immersive-play .finish-actions button.primary:after{inset:5px;border:1px dashed #ffe0a5;border-radius:inherit}
+.immersive-play .editor-footer button.primary svg{width:25px;height:25px;stroke-width:3}
+.immersive-play .finish-actions{display:grid;grid-template-columns:1.45fr 1fr;gap:8px;min-height:120px;padding:28px 23px max(23px,env(safe-area-inset-bottom))}
+.immersive-play .finish-actions button.big{font-size:19px;gap:6px}.immersive-play .finish-actions button.primary{font-size:21px}.immersive-play .finish-actions .painted-art{width:32px;height:32px}
+.immersive-play .finish-stage .main-avatar{inset:clamp(147px,19vh,166px) 0 34px!important}
+.immersive-play .finish-stage .main-avatar.with-friend{inset:clamp(147px,19vh,166px) -12px 50px 56px!important}
+.immersive-play .finish-stage .friend{bottom:30px}
+.immersive-play .story-stage[data-scene=princess] .main-avatar.pop{animation:ballroom-twirl .55s cubic-bezier(.2,.7,.4,1)}
+@keyframes ballroom-twirl{0%,100%{transform:rotate(0deg) scale(1)}35%{transform:rotate(-2.5deg) scale(1.035)}70%{transform:rotate(2deg) scale(1.01)}}
+@media(max-height:800px){
+ .immersive-play .wardrobe-panel{padding:17px 16px max(12px,env(safe-area-inset-bottom));gap:4px}
+ .immersive-play .choice{height:103px;min-height:103px;grid-template-rows:minmax(0,1fr) 21px}
+ .immersive-play .stage .main-avatar{inset:130px 0 9px!important}.immersive-play .story-stage .main-avatar.with-friend{inset:130px -17px 9px 60px!important}
+ .immersive-play .stage .voice-box{top:76px;min-height:48px;padding:3px 6px 3px 11px}
+ .immersive-play .finish-stage .main-avatar.with-friend{inset:136px -12px 48px 54px!important}
+}
+@media(max-width:380px){.immersive-play .wardrobe-panel{padding-left:13px;padding-right:13px}.immersive-play .tabs button small{font-size:13px}.immersive-play .editor-footer button{font-size:15px}.immersive-play .editor-footer button.primary{font-size:19px}.immersive-play .choice{min-width:67px}.immersive-play .swipe-section{grid-template-columns:36px minmax(0,1fr) 36px;gap:3px}.immersive-play .rail-arrow{width:36px;min-width:36px}.immersive-play .choice>span:last-of-type{font-size:10px}}
+@media(max-height:680px){
+ .immersive-play .top{height:50px;min-height:50px;top:5px}.immersive-play .top .heading{padding:10px 4px 7px;min-height:44px}.immersive-play .top .heading h1{font-size:20px}.immersive-play .top .heading:before{width:49px;height:23px;top:-15px}
+ .immersive-play .stage .voice-box{top:59px;width:min(89%,290px);min-height:45px}.immersive-play .stage .voice-box .voice-line{font-size:13px}
+ .immersive-play .stage .main-avatar{inset:117px 0 6px!important}.immersive-play .story-stage .main-avatar.with-friend{inset:117px -16px 7px 60px!important}
+ .immersive-play .wardrobe-panel{padding-top:14px;padding-bottom:8px;gap:3px}.immersive-play .tabs{flex-basis:49px}.immersive-play .tabs button svg{width:20px;height:20px}
+ .immersive-play .choice{height:86px;min-height:86px;grid-template-rows:minmax(0,1fr) 19px}.immersive-play .editor-footer{flex-basis:49px}.immersive-play .editor-footer button{min-height:48px}.immersive-play .editor-footer button[data-action=undo]{min-height:48px}
+}
+@media(prefers-reduced-motion:reduce){.immersive-play .main-avatar.pop,.immersive-play .story-stage[data-scene=princess] .main-avatar.pop{animation:none}}
+
+/* Physical play targets: tap the figure or drag an outfit upward from the rail. */
+.immersive-play{background-size:cover;background-position:center bottom}
+.immersive-play .top .heading:before{top:-11px;width:63px;height:24px}
+.immersive-play .swipe-section{grid-template-columns:48px minmax(0,1fr) 48px}
+.immersive-play .rail-arrow{width:48px;min-width:48px;height:52px;min-height:48px}
+.immersive-play .choice{touch-action:pan-x;user-select:none;-webkit-user-drag:none}
+.immersive-play .choice img{pointer-events:none;-webkit-user-drag:none}
+.immersive-play .avatar-touch{position:absolute;z-index:2;left:17%;right:17%;top:3%;bottom:3%;min-width:48px;min-height:48px;border:0;background:transparent;border-radius:40%;pointer-events:auto;cursor:pointer}
+.immersive-play .avatar-touch:active{transform:none}
+.immersive-play .stage.dress-drop-ready:after{content:"";position:absolute;inset:10px;border:3px dashed #ffe7aebd;border-radius:28px;pointer-events:none;z-index:8;box-shadow:inset 0 0 40px #fff5b25c}
+.garment-drag-ghost{position:fixed;z-index:1000;width:105px;height:105px;object-fit:contain;transform:translate(-50%,-50%);pointer-events:none;filter:drop-shadow(0 8px 10px #744b6e77)}
+.immersive-play .story-stage[data-scene=picnic] .main-avatar.pop{animation:meadow-hop .48s ease-out}
+.immersive-play .story-stage[data-scene=rainy] .main-avatar.pop{animation:rain-sway .6s ease-out}
+.immersive-play .story-stage[data-scene=birthday] .main-avatar.pop{animation:party-hop .5s ease-out}
+.immersive-play .story-stage[data-scene=beach] .main-avatar.pop{animation:rain-sway .55s ease-out}
+@keyframes meadow-hop{0%,100%{transform:translateY(0)}45%{transform:translateY(-13px) rotate(-1deg)}}
+@keyframes rain-sway{0%,100%{transform:rotate(0deg)}35%{transform:rotate(-3deg)}65%{transform:rotate(2deg)}}
+@keyframes party-hop{0%,100%{transform:translateY(0) scale(1)}35%{transform:translateY(-10px) scale(1.03)}65%{transform:scale(.985)}}
+@media(max-width:350px){.immersive-play .choice{min-width:59px}.immersive-play .choice>span:last-of-type{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.immersive-play .stage .main-avatar.pop{animation:none!important}}
+.immersive-play .top .audio-popover .icon-button{display:flex;flex-direction:column;min-height:65px;border-radius:13px;padding:5px 3px;row-gap:3px}
+.immersive-play .top .audio-popover .icon-button small{display:block;font-family:Jua,'Malgun Gothic',sans-serif;font-size:12px;line-height:1.1}
+.immersive-play .top .audio-popover .icon-button.off{background:#e9d7db;color:#9f7085}
