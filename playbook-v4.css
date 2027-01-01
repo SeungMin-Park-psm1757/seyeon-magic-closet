@@ -171,3 +171,17 @@
 @keyframes storybook-seal{0%{transform:scale(.7);opacity:.4}55%{transform:scale(1.1);opacity:1}100%{transform:scale(1);opacity:1}}
 @media(max-width:375px){.page .top{grid-template-columns:44px minmax(0,1fr) 91px;gap:4px}.page .top .head-audio{gap:3px}.page .top .heading{padding:8px 3px 6px}.page .top .heading h1{font-size:20px}}
 @media(prefers-reduced-motion:reduce){#app button{transition:none!important;transform:none!important}.immersive-play .finish-stage .friend.greeting-pop img,.page .newly-saved,.page .photo-seal{animation:none!important}.garment-drag-ghost{transition:none}}
+
+/* V7: child-safe system-back confirmation; default is to keep playing. */
+.exit-overlay{position:absolute;inset:0;z-index:100;display:grid;place-items:center;padding:18px;background:#442b3990;overscroll-behavior:contain;touch-action:manipulation}
+.exit-book{position:relative;width:min(100%,340px);padding:30px 20px 20px;background:#fff5e4;border:2px solid #dcb078;border-radius:28px;outline:3px solid #fff5dd;box-shadow:0 7px 0 #71473454,0 15px 42px #573c425c;text-align:center;font-family:Jua,'Malgun Gothic',sans-serif;color:#873d59}
+.exit-art{position:absolute;top:-23px;left:50%;transform:translateX(-50%);width:92px;height:45px;pointer-events:none}.exit-art img{width:100%;height:100%;filter:drop-shadow(1px 2px 1px #6b40394b)}
+.exit-book h2{font:400 clamp(23px,7vw,29px)/1.2 Jua,'Malgun Gothic',sans-serif;margin:7px 0 8px;word-break:keep-all}
+.exit-book p{font:400 17px/1.3 Jua,'Malgun Gothic',sans-serif;margin:0 0 20px;color:#9a6754}
+.exit-actions{display:grid;grid-template-columns:1fr;gap:10px}
+.exit-actions button{display:flex;justify-content:center;align-items:center;gap:8px;min-height:58px;width:100%;border:2px solid #e0b37c;border-radius:24px;color:#8b455c;background:#fff0d7;box-shadow:0 3px 0 #9e745046;font:400 23px/1.1 Jua,'Malgun Gothic',sans-serif}
+.exit-actions .exit-continue{min-height:66px;background:#b8496d;color:#fff4da;border-color:#e2b37d;box-shadow:0 4px 0 #89405c75;font-size:26px}
+.exit-actions button img,.exit-actions button svg{height:30px;width:30px}
+.exit-actions .exit-confirm svg{stroke:#9b6342}
+.exit-actions button:focus-visible{outline:3px solid #97644b;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.exit-actions button{transition:none!important}}
