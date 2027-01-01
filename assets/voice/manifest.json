@@ -1,5 +1,5 @@
 {
-  "provider": "Google Gemini 3.8 Flash TTS via existing AI Narration Studio ADC (34/34 generated; other clips retained)",
+  "provider": "Google Gemini 3.8 Flash TTS via existing AI Narration Studio ADC; V4 voices preserved and Plus guidance clips added",
   "lang": "ko-KR",
   "clips": [
     {
@@ -375,6 +375,206 @@
       "voice": "Despina",
       "duration": 3.81,
       "sha256": "9a8fb88c10d469ece0dd2cd1df09c270cfd7cec0480a533583f89b5e04a53d48"
+    },
+    {
+      "id": "plus-home",
+      "file": "plus-home.mp3",
+      "speaker": "guide",
+      "text": "세연아, 안녕! 옷을 꾸미려면 별을, 이야기는 책을 눌러 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 5.68,
+      "sha256": "57a8577177f5245ac8fa8f527a175625721a3265c7fcde59a20368e06bf58508"
+    },
+    {
+      "id": "plus-choose-story",
+      "file": "plus-choose-story.mp3",
+      "speaker": "guide",
+      "text": "어디로 떠날까? 가고 싶은 곳의 그림을 톡 눌러 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 4.37,
+      "sha256": "5f948fcec31384db92a60f664d23f6cca79baf30911c8b6167941ba5f1c06e72"
+    },
+    {
+      "id": "plus-choose-friend",
+      "file": "plus-choose-friend.mp3",
+      "speaker": "guide",
+      "text": "옷을 입혀 줄 친구의 그림을 톡 눌러 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 3.17,
+      "sha256": "a6cb3dbbe40efdbfae448d29b9c5e76afdb084a498d3a2749b6f45db5b107e5a"
+    },
+    {
+      "id": "plus-looks",
+      "file": "plus-looks.mp3",
+      "speaker": "guide",
+      "text": "옷 그림을 톡 누르거나 친구 위로 끌어 올려 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 4.37,
+      "sha256": "dc132615b48d3cd94433f72204b0486f86241de8b3c902d306a762c5b2b05a13"
+    },
+    {
+      "id": "plus-picnic-start",
+      "file": "plus-picnic-start.mp3",
+      "speaker": "friend",
+      "text": "꽃밭으로 소풍 가자! 마음에 드는 옷 그림을 톡 눌러 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 4.29,
+      "sha256": "87264c08138cd16753f4776d996d8f77f4f0b370df059f168ecf7593c4ebab9d"
+    },
+    {
+      "id": "plus-princess-start",
+      "file": "plus-princess-start.mp3",
+      "speaker": "friend",
+      "text": "별빛 무도회에 갈까? 옷 그림을 눌러 예쁘게 입혀 줘.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 4.93,
+      "sha256": "076532fb9327fe8e19c7350d53d7a0ce745d44e5d95dadeb4cb7ffb95fa472e1"
+    },
+    {
+      "id": "plus-rainy-start",
+      "file": "plus-rainy-start.mp3",
+      "speaker": "friend",
+      "text": "비 오는 날이야! 입히고 싶은 옷 그림을 톡 눌러 줘.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 4.651,
+      "sha256": "1f4bfa7e63ffd9f172096f19e3dfb83bf4f655e06117dbbaf35fb234fae7dd2a"
+    },
+    {
+      "id": "plus-birthday-start",
+      "file": "plus-birthday-start.mp3",
+      "speaker": "friend",
+      "text": "친구 생일 파티야! 멋진 옷 그림을 골라 눌러 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 4.14,
+      "sha256": "e0f2dfef1e1c13717e2ab973319464eeed016bc48a4feea59609dd6de3e6400d"
+    },
+    {
+      "id": "plus-beach-start",
+      "file": "plus-beach-start.mp3",
+      "speaker": "friend",
+      "text": "바다 친구를 만나러 가자! 옷 그림을 톡 눌러 골라 줘.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 4.24,
+      "sha256": "392ba2e020e5198432fcc9100cdc82fb22feaa6da294ecf32fb9fe7ad028b3b9"
+    },
+    {
+      "id": "plus-colors",
+      "file": "plus-colors.mp3",
+      "speaker": "guide",
+      "text": "동그란 색깔을 톡 누르면 옷 색이 바뀌어.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 3.41,
+      "sha256": "d597c2e4a7bc124035c86fd655441c20bdf27ca8770ba0cade3baffc8a0cfd0e"
+    },
+    {
+      "id": "plus-patterns",
+      "file": "plus-patterns.mp3",
+      "speaker": "guide",
+      "text": "별이나 꽃무늬를 톡 눌러 옷에 꾸며 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 3.85,
+      "sha256": "98254c5a824e57da9d5d3f878a606c0cee4f9f90ac2024ca0014643f3f76d240"
+    },
+    {
+      "id": "plus-scene",
+      "file": "plus-scene.mp3",
+      "speaker": "guide",
+      "text": "가고 싶은 곳의 그림을 톡 눌러 배경을 바꿔 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 3.79,
+      "sha256": "9938b85e60f1e5298c6d7691d092433b09da553ff1cb9fd90a48ba86317e1154"
+    },
+    {
+      "id": "plus-decoration",
+      "file": "plus-decoration.mp3",
+      "speaker": "guide",
+      "text": "별이나 하트 그림을 톡 눌러 장식해 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 3.19,
+      "sha256": "2062ed0f091c5f2ce6e6baf4bc7e0b93acf0908805fc833d18305cfc9af3e124"
+    },
+    {
+      "id": "plus-finish",
+      "file": "plus-finish.mp3",
+      "speaker": "friend",
+      "text": "멋진 옷이 완성됐어! 카메라를 누르면 사진첩에 쏙 들어가.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 5.68,
+      "sha256": "785299186f901b136867bcdc5191a8f76f7031a36a592c1388be003b6a6f208a"
+    },
+    {
+      "id": "plus-story-finish",
+      "file": "plus-story-finish.mp3",
+      "speaker": "friend",
+      "text": "친구를 톡 눌러 인사해 봐! 카메라를 누르면 사진을 남길 수 있어.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 5.7,
+      "sha256": "ab0d1f10fcc8ca9884961ada5a5a2095d87e3d0144702ca7f74382b6761dd8ac"
+    },
+    {
+      "id": "plus-album",
+      "file": "plus-album.mp3",
+      "speaker": "guide",
+      "text": "사진첩이야! 사진 아래 옷 그림을 누르면 다시 꾸밀 수 있어.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 5.2,
+      "sha256": "ece07cbaece7c9c15e34aababda828a69328511bf0d51007f60dbabb0f67bcd0"
+    },
+    {
+      "id": "plus-album-empty",
+      "file": "plus-album-empty.mp3",
+      "speaker": "guide",
+      "text": "아직 사진이 없네. 별 그림을 눌러 옷을 꾸며 볼까?",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Sulafat",
+      "duration": 4.73,
+      "sha256": "5dcafd8dec51e3f023c1de4955ab7091fcbf669244bd462d931e7b6a45c2ef9f"
+    },
+    {
+      "id": "plus-photo",
+      "file": "plus-photo.mp3",
+      "speaker": "friend",
+      "text": "찰칵! 사진첩에 넣었어. 사진 아래 옷 그림을 누르면 다시 꾸밀 수 있어.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 6.8,
+      "sha256": "a147b819fe950c691afd3480c2f8c49ec3b44802c603bc36bc46c0c77e4acb7c"
+    },
+    {
+      "id": "plus-idle-friendly",
+      "file": "plus-idle-friendly.mp3",
+      "speaker": "friend",
+      "text": "천천히 골라도 좋아. 마음에 드는 그림을 톡 눌러 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 4.47,
+      "sha256": "3081404ea16985b7209e7c0ce5f3c5557651531247a0ffc9d665fa76d95707e0"
+    },
+    {
+      "id": "plus-ready",
+      "file": "plus-ready.mp3",
+      "speaker": "friend",
+      "text": "잘 어울려! 다 꾸몄으면 아래 맨 오른쪽 버튼을 눌러 봐.",
+      "source": "Google Gemini 3.8 Flash TTS via existing Vertex ADC",
+      "voice": "Leda",
+      "duration": 5.84,
+      "sha256": "b5852edf788baeb2eba720a378430d93f6cbb46f915790e49f6a947ef9f47fe2"
     }
   ]
 }

@@ -20,5 +20,5 @@ function speak(id, opt = {}) {
  audio.addEventListener('error',fallback,{once:true});
  opt.duck?.(true); audio.play().catch(fallback);
 }
-window.CLOSET_VOICE={speak,stop,last:()=>last,text:id=>lines[id]||''};
+window.CLOSET_VOICE={speak,stop,busy:()=>!!active&&!active.ended||('speechSynthesis' in window&&speechSynthesis.speaking),last:()=>last,text:id=>lines[id]||''};
 })();
